@@ -1,18 +1,22 @@
 Hi, I'm Motunrayo 👋
 
-I'm a Junior Data Analyst interested in transforming raw data into meaningful insights that support business decisions.
+Junior Data Analyst
 
-Tools & Technologies
+I'm interested in transforming raw data into meaningful insights that support business decisions.
 
-"Microsoft Excel" (https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-"Power BI" (https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+Technical Skills
 
-Current Project
+- Microsoft Excel
+- SQL (MySQL)
+- Power BI
+
+Featured Project
 
 Project 001: Retail Financial Performance & Profitability Analysis
 
-An end-to-end analytics project exploring retail revenue, costs, profitability, expenses and business performance.
+An end-to-end data analytics project focused on retail revenue, costs, profitability, operating expenses, store performance and budget versus actual analysis.
+
+Tools Used: Microsoft Excel, MySQL and Power BI.
 
 Areas of Interest
 
@@ -20,4 +24,8 @@ Areas of Interest
 - Financial Analysis
 - Supply Chain Analytics
 
-I'm continuously developing my analytical skills through practical projects and hands-on learning.
+Currently
+
+Building practical data analytics projects and strengthening my skills in business analysis and data-driven decision-making.
+
+Open to remote opportunities worldwide.

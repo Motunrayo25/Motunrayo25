@@ -18,12 +18,6 @@ An end-to-end data analytics project focused on retail revenue, costs, profitabi
 
 Tools Used: Microsoft Excel, MySQL and Power BI.
 
-Areas of Interest
-
-- Business Intelligence
-- Financial Analysis
-- Supply Chain Analytics
-
 Currently
 
 Building practical data analytics projects and strengthening my skills in business analysis and data-driven decision-making.
